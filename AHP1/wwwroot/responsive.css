@@ -1,0 +1,152 @@
+@media (max-width: 700px) {
+
+    body {
+        padding-top: 100px;
+    }
+
+    .logo h1 {
+        font-size: 50px;
+        -webkit-text-stroke: 2px black;
+    }
+
+    .nav {
+        padding: 10px 5px;
+    }
+
+    .nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding: 0;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .nav ul li {
+        width: 45%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .nav ul li a {
+        width: 100%;
+        text-align: center;
+        display: block;
+        font-size: 18px;
+        padding: 8px;
+        border: 4px solid black;
+        border-radius: 20px;
+        color: #e53935;
+        -webkit-text-stroke: 1px black;
+    }
+
+    /* 🔥 ODCHUDZONE SEKCJE */
+    .Ranking,
+    .News,
+    .events {
+        padding: 10px;
+        margin: 8px;
+    }
+
+    .Ranking h1,
+    .tekst-glowny1 h1,
+    .tekst-glowny2 h1 {
+        font-size: 28px;
+        -webkit-text-stroke: 2px black;
+    }
+
+    .Ranking h2 {
+        font-size: 18px;
+    }
+
+    .Ranking h3 {
+        font-size: 20px;
+        color: goldenrod;
+        -webkit-text-stroke: 1px black;
+    }
+
+    .Ranking li {
+        font-size: 15px;
+        margin: 4px 0;
+    }
+
+    /* 🔥 BLOKI - LEKKO MNIEJSZE */
+    .Flyweight,
+    .Bantamweight,
+    .Featherweight,
+    .Lightweight,
+    .Welterweight,
+    .Middleweight,
+    .LightHeavyweight,
+    .Heavyweight {
+        width: 90%;
+        max-width: 400px;
+        margin: 10px auto;
+        height: auto;
+        text-align: center;
+    }
+
+    .pfp {
+        width: 90%;
+        max-width: 400px;
+        margin: 10px auto;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .warstwa0,
+    .warstwa1,
+    .warstwa2,
+    .warstwa3 {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* 🔥 NAJWAŻNIEJSZE - OBRAZKI */
+    .Ranking img,
+    .pfp img {
+        width: 90%;
+        max-width: 350px;
+        height: auto;
+        object-fit: cover;
+        border: 2px solid black;
+        border-radius: 20px;
+        box-shadow: 0 -5px 15px rgba(0,0,0,0.4);
+        display: block;
+        margin: 0 auto;
+    }
+
+    .News h1 {
+        font-size: 24px;
+    }
+
+    .News h2 {
+        font-size: 18px;
+    }
+
+    .News h3 {
+        font-size: 15px;
+    }
+
+    .events h1 {
+        font-size: 24px;
+    }
+
+    .events h2 {
+        font-size: 16px;
+    }
+
+    footer {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .stopa3 {
+        text-align: center;
+    }
+}

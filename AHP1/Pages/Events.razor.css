@@ -1,0 +1,33 @@
+﻿.events {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+    letter-spacing: 2px;
+}
+
+
+h2 {
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    margin-bottom: 2rem; 
+   
+    font-size: 1.2rem;
+    font-weight: normal;
+    line-height: 1.6;
+    color: #ffffff; 
+}
+
+.events {
+    animation: fadeIn 0.7s ease;
+}
